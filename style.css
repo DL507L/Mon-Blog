@@ -1,0 +1,176 @@
+ 
+#bod1 { background-color:bisque;
+       background-image: url( ./images/mkis.jpg);   /* Stle pour le corps, precisement l'arriere plan  */
+       background-size:cover;
+       background-repeat: no-repeat;
+       background-position: center;
+       font-family: Arial, sans-serif;
+}
+ 
+
+
+header{
+    background-color: black; 
+    color: white;
+    width: auto;
+    height: 97px;
+    text-align: center;
+     background-image: url(./images/vrai.png);  /* Style pour l'en-tete */
+    background-repeat: no-repeat;
+    background-position: right;
+    background-size: 97px auto;
+   position:sticky;
+   top: 0;
+    } 
+
+   #others{
+     font-family: Arial, sans-serif;   /* Prise de la font-family pour le corps des pages differentes de l'accueil */
+   }
+
+nav ul li{
+    display: inline-block;
+    margin-right: 20px;      /* Disposition des liens de navigation dans l'en-tete*/ 
+    
+}
+  
+#block1 #block2{
+         display: grid;
+         grid-template-columns: auto ;             /*Disposition des  articles dans la grille*/
+         grid-template-rows: auto auto auto;
+}
+
+
+
+#aside{
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto auto;   /*Disposition des categories et des articles populaires*/
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;  /*Style pour ajuster les grilles correctement*/
+    gap: 20px;
+}
+
+#pied .bas {
+        background-color: blue;
+        display: flex;                      /* style pour le pied de l'accueil */
+        justify-content: space-between;
+}
+
+
+a:link{
+    color: white;            /* Pseudo-lien */  
+    text-decoration: none;
+}
+ #links a:visited{
+    color: white;          /*Pseudo-lien pour apres visite du lien*/
+}
+
+#links a:active{
+    color: red;
+}
+
+#commentaires, #partage, #recommandes {
+  margin-top: 40px;
+  padding: 20px;                           /*Style pour les 3 sections au bas de l'article*/
+  border-top: 1px solid gainsboro;
+}
+
+#imgs{
+    width: 100px;          /*Tailles des icones de partages*/
+    height: 70px;
+}
+#wa{
+    width: 80px;           /*Taille de l'icone de whatsapp*/
+    height: 80px;
+}
+
+#imgs #wa{
+    display: flex;
+    justify-content: space-between;      /*Disposition des icones de partage*/
+}
+
+#commentaires{
+    background-color: grey;        /*Arriere plan de la section commentaire*/
+}
+
+
+ #partage a {
+   margin: 0 10px;   /*Pour bien ajuster les icones*/
+    
+}
+
+/* #cr7 a:visited{
+          color: red;   /**/
+
+
+
+.a-propos {
+ 
+  margin: 40px auto;
+  background-color: wheat;       /*Style pour la page a-props*/
+width: 800px;
+height: 250px;
+}
+
+
+
+#contacts {
+  font-family: Arial, sans-serif;
+  background-color: whitesmoke;      /*Style pour la page de contacts*/
+   margin: 20px;
+}
+
+h3 {
+  color:midnightblue ;     /*Petite couleur pour perfectionner le design des titres en h3*/
+  }
+
+.infos-alternatives {
+  background-color: white;
+  border: 1px solid gainsboro;     /*Style concernant les infos alternatives dans la page de contacts*/
+   border-radius: 10px;
+  width: 400px;
+}
+
+
+.infos-alternatives a {
+  color: blue;                   /*Couleur des liens de l'adreese e-mail et du numero */
+  text-decoration: none;
+}
+
+.infos-alternatives a:active {
+  text-decoration: underline;
+}
+
+
+#recommandation a{
+    color: black;      /*Couleur des liens des articles recommandes*/
+}
+
+
+
+@keyframes anime { 
+          0%{ background-color: blue; }
+          20%{background-color: green;}
+          30%{background-color: yellow;}
+          40%{background-color:orangered ;}
+          50% {background-color: red;}
+         60% {background-color: black;}           /*animation au bas de certaines pages*/
+        70%{background-color:dimgray ;} 
+        80%{background-color:seagreen ;}
+        90%{background-color: aqua;
+        transform: translateX(1024px);}
+       }
+
+ #anime { 
+        background-color: blue;
+        width: 300px;
+        height: 300px;
+        animation-name: anime;
+        animation-duration: 18s;                    /*Ajout des autres elements essentiels au bon fonctionnement de l'animation*/
+        animation-iteration-count: infinite;
+       border-radius: 50%;
+        margin: 30px;
+}

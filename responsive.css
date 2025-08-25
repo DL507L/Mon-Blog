@@ -1,0 +1,33 @@
+ @media  screen and (max-width:767px) {
+    body{
+        font-family:Tahoma, sans-serif
+        ;
+           }
+           .container{
+            display: grid;
+            grid-template-columns: 1;
+                       }
+           
+         .siuuu{
+                 width: 100%;
+                 height: auto;
+                       }
+ } 
+ @media screen and (min-width:1024px) {
+
+    .container1 { display: grid;
+    grid-template-columns: auto auto auto ;} 
+    nav a:hover{   
+        color: white; 
+
+    }
+    
+ }
+
+ @media (min-width: 768px) and (max-width: 1023px) {
+  .container1 {
+   display: grid;
+   grid-template-columns: 2;
+    flex-direction: column; 
+  }
+}
